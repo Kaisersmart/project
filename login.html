@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Pet Game</title>
+    <link rel="stylesheet" href="css/login.css">
+    <script defer src="js/script.js"></script>
+</head>
+<body>
+    <div class="wrapper">
+        <form id="login-form">
+            <h1>Login</h1>
+
+            <!-- Username -->
+            <div class="input-box">
+                <label for="login-username">Username</label>
+                <input type="text" id="login-username" name="login-username" placeholder="Enter username" required>
+            </div>
+
+            <!-- Password -->
+            <div class="input-box">
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" name="login-password" placeholder="Enter password" required>
+            </div>
+
+            <!-- Message block -->
+            <p id="message"></p>
+
+            <!-- Login button -->
+            <button type="submit" class="btn">Login</button>
+
+            <!-- Register link -->
+            <div class="register-link">
+                <p>Don't have an account? <a href="register.html">Register</a></p>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
+
